@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دار الخلف للاستشارات والتدريب | Dar AlKhalaf for Consulting &amp; Training</title>
+<meta name="description" content="دار الخلف للاستشارات والتدريب — شركة كويتية منذ 2009. استشارات متخصصة وتدريب مهني للجهات الحكومية والقطاع الخاص في الكويت والخليج.">
+<link rel="icon" href="https://www.designarena.ai/u/99a9d392-5be0-4176-94ce-8e934a9bb53f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-950:#030E19; --navy-900:#04121F; --navy-800:#07263E; --navy:#0A3553; --navy-600:#14507C;
+  --gold:#C2A059; --gold-2:#D9BC7E; --gold-3:#EBDDB4; --ink:#122A3F; --muted:#5B6B7A;
+  --bg:#F8F6F1; --line:#E7DFCF; --card:#FFFFFF; --radius:22px;
+  --shadow:0 20px 50px rgba(4,18,31,.10); --shadow-sm:0 10px 28px rgba(4,18,31,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden}
+html[lang="ar"] body{font-family:'IBM Plex Sans Arabic','Manrope',sans-serif}
+html[lang="en"] body{font-family:'Manrope','IBM Plex Sans Arabic',sans-serif;line-height:1.7}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3{font-family:'Cormorant Garamond','Manrope',serif;letter-spacing:.2px}
+::selection{background:var(--gold);color:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select,textarea{font-family:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.container{max-width:1240px;margin:0 auto;padding:0 24px}
+section{scroll-margin-top:92px}
+.tg{background:linear-gradient(120deg,#A9853F,var(--gold-2) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Topbar ---------- */
+.topbar{background:#000;color:#CDBB8F;font-size:12.5px;padding:7px 0}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.topbar-left{display:flex;gap:18px;opacity:.9}
+.topbar a:hover{color:#fff}
+@media(max-width:760px){.topbar{display:none}}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:200;background:rgba(4,18,31,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(194,160,89,.25);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 14px 36px rgba(0,0,0,.35)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo-wrap{width:196px;height:56px;flex-shrink:0;border-radius:10px;overflow:hidden;background:#000;border:1px solid rgba(194,160,89,.35);position:relative}
+.logo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+nav.main-nav{display:flex;gap:4px}
+nav.main-nav a{color:#DCE6EF;font-size:14.5px;font-weight:600;padding:9px 13px;border-radius:999px;transition:.25s;white-space:nowrap}
+nav.main-nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+nav.main-nav a.active{color:var(--navy-900);background:linear-gradient(120deg,var(--gold-2),var(--gold))}
+.nav-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.lang-toggle{display:flex;align-items:center;gap:7px;color:#E8D9B0;border:1px solid rgba(194,160,89,.5);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;transition:.25s}
+.lang-toggle:hover{background:var(--gold);color:var(--navy-900)}
+.lang-toggle svg{width:16px;height:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 26px;border-radius:999px;font-size:15px;font-weight:700;transition:.28s;border:1px solid transparent;white-space:nowrap}
+.btn svg{width:17px;height:17px;flex-shrink:0}
+.btn-gold{background:linear-gradient(120deg,var(--gold-2),var(--gold) 60%,#A9853F);color:#16283C;box-shadow:0 12px 26px rgba(194,160,89,.35)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(194,160,89,.45)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-600);transform:translateY(-3px)}
+.btn-outline{border-color:rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.04)}
+.btn-outline:hover{border-color:var(--gold-2);color:var(--gold-2);transform:translateY(-3px)}
+.btn-outline-navy{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-outline-navy:hover{background:var(--navy);color:#fff;transform:translateY(-3px)}
+.btn-nav{padding:10px 20px;font-size:13.5px}
+.hamburger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.25);color:#fff;align-items:center;justify-content:center}
+.hamburger svg{width:22px;height:22px}
+.mobile-menu{display:none;background:var(--navy-900);border-top:1px solid rgba(194,160,89,.25);padding:14px 24px 22px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;color:#E3ECF4;padding:12px 6px;border-bottom:1px solid rgba(255,255,255,.07);font-weight:600;font-size:15px}
+.mobile-menu .btn{width:100%;margin-top:16px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;background:radial-gradient(900px 520px at 85% -10%,rgba(194,160,89,.22),transparent 60%),radial-gradient(800px 500px at 5% 110%,rgba(20,80,124,.55),transparent 60%),linear-gradient(135deg,var(--navy-950),var(--navy-800) 55%,var(--navy));color:#fff;overflow:hidden;padding:74px 0 88px}
+.hero-pattern{position:absolute;inset:0;opacity:.055;pointer-events:none}
+.hero-pattern svg{width:100%;height:100%}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-weight:700;font-size:13px;margin-bottom:18px}
+html[lang="en"] .eyebrow{text-transform:uppercase;letter-spacing:2.2px;font-size:11.5px}
+.eyebrow::before{content:"";width:36px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(194,160,89,.12);border:1px solid rgba(194,160,89,.4);color:var(--gold-3);font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;margin-bottom:24px}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 0 4px rgba(217,188,126,.2)}
+.hero h1{font-size:clamp(40px,5.2vw,66px);line-height:1.22;font-weight:700;margin-bottom:14px}
+html[lang="ar"] .hero h1{line-height:1.35}
+.hero-sub{font-size:clamp(18px,2vw,23px);color:var(--gold-3);font-weight:600;margin-bottom:18px;line-height:1.55}
+.hero-p{color:#C3D2DF;font-size:16.5px;max-width:560px;margin-bottom:34px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.hero-note{font-size:13px;color:#8FA5B8;display:flex;align-items:center;gap:8px}
+.hero-note svg{width:15px;height:15px;color:var(--gold)}
+.hero-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px;border-top:1px solid rgba(255,255,255,.12);padding-top:26px}
+.hero-mini .num{font-size:clamp(22px,2.4vw,31px);font-weight:800;color:#fff;line-height:1.2}
+.hero-mini .lbl{font-size:12px;color:#9FB4C6;line-height:1.5;margin-top:4px}
+
+/* hero visual */
+.hero-visual{position:relative}
+.logo-card{background:#000;border:1px solid rgba(194,160,89,.4);border-radius:26px;padding:20px 22px 14px;box-shadow:0 34px 70px rgba(0,0,0,.5);position:relative;z-index:2}
+.logo-card-img{border-radius:14px;overflow:hidden;aspect-ratio:2.55/1;background:#000}
+.logo-card-img img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+.logo-card-cap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;color:#B9A878;font-size:12px}
+.logo-card-cap b{color:var(--gold-2)}
+.hero-imgs{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:14px}
+.hero-imgs figure{border-radius:18px;overflow:hidden;height:158px;border:1px solid rgba(255,255,255,.14)}
+.hero-imgs img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero-imgs figure:hover img{transform:scale(1.07)}
+.float-badge{position:absolute;inset-inline-start:-14px;bottom:118px;z-index:3;background:#fff;color:var(--ink);border-radius:16px;padding:12px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;animation:floaty 5s ease-in-out infinite}
+.float-badge .fb-num{font-size:21px;font-weight:800;color:var(--navy);line-height:1.1}
+.float-badge .fb-lbl{font-size:11.5px;color:var(--muted);line-height:1.4;max-width:130px}
+.float-badge .fb-ico{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--gold-2),var(--gold));display:flex;align-items:center;justify-content:center;color:#fff;flex-shrink:0}
+.float-badge .fb-ico svg{width:20px;height:20px}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.since-badge{position:absolute;top:-16px;inset-inline-end:18px;z-index:3;background:linear-gradient(120deg,var(--gold-2),var(--gold));color:#1B2E44;border-radius:14px;padding:9px 16px;text-align:center;box-shadow:0 14px 28px rgba(194,160,89,.4);transform:rotate(2.5deg)}
+.since-badge b{display:block;font-size:16px;line-height:1.15}
+.since-badge span{font-size:10.5px;font-weight:600;opacity:.85}
+
+/* ---------- Sections common ---------- */
+.section{padding:96px 0}
+.section-white{background:#fff}
+.sec-head{max-width:720px;margin-bottom:48px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.sec-head.center .eyebrow::after{content:"";width:36px;height:2px;background:linear-gradient(90deg,transparent,var(--gold));border-radius:2px}
+.sec-title{font-size:clamp(30px,3.6vw,44px);line-height:1.3;font-weight:700;color:var(--navy);margin-bottom:14px}
+html[lang="ar"] .sec-title{line-height:1.45}
+.sec-sub{color:var(--muted);font-size:16.5px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-media{position:relative}
+.about-media .main-img{border-radius:26px;height:440px;width:100%;object-fit:cover;box-shadow:var(--shadow)}
+.about-media::before{content:"";position:absolute;inset:-18px auto auto -18px;width:180px;height:180px;border-radius:26px;background:linear-gradient(135deg,var(--gold-2),var(--gold));opacity:.28;z-index:-0}
+html[dir="rtl"] .about-media::before{inset:-18px 18px auto auto}
+.about-exp{position:absolute;bottom:22px;inset-inline-end:22px;background:var(--navy);color:#fff;border-radius:18px;padding:16px 22px;box-shadow:var(--shadow);border:1px solid rgba(194,160,89,.4)}
+.about-exp b{font-size:26px;color:var(--gold-2);display:block;line-height:1.1}
+.about-exp span{font-size:12.5px;color:#B9CBD9}
+.about-text .lead{font-size:19px;font-weight:700;color:var(--navy);margin-bottom:14px;line-height:1.7}
+.about-text p{color:var(--muted);margin-bottom:16px;font-size:15.5px}
+.about-checks{display:grid;gap:11px;margin:24px 0 30px}
+.about-checks li{list-style:none;display:flex;align-items:center;gap:11px;font-weight:600;font-size:15px;color:var(--ink)}
+.about-checks .ck{width:24px;height:24px;border-radius:50%;background:rgba(194,160,89,.16);color:#96762F;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.about-checks .ck svg{width:13px;height:13px}
+.about-btns{display:flex;gap:13px;flex-wrap:wrap}
+
+/* ---------- Services ---------- */
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.svc-card{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:var(--shadow-sm);transition:.35s;display:flex;flex-direction:column}
+.svc-card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.svc-img{height:240px;position:relative;overflow:hidden}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svc-card:hover .svc-img img{transform:scale(1.06)}
+.svc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,18,31,.55),transparent 55%)}
+.svc-tag{position:absolute;bottom:16px;inset-inline-start:20px;z-index:2;background:rgba(4,18,31,.72);backdrop-filter:blur(6px);color:var(--gold-3);border:1px solid rgba(194,160,89,.5);font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px}
+.svc-body{padding:28px 30px 30px;display:flex;flex-direction:column;flex:1}
+.svc-body h3{font-size:24px;color:var(--navy);margin-bottom:12px;line-height:1.4}
+.svc-body p{color:var(--muted);font-size:15px;margin-bottom:18px}
+.svc-list{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.svc-list span{background:var(--bg);border:1px solid var(--line);color:var(--navy);font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:999px}
+.svc-body .btn{margin-top:auto;align-self:flex-start}
+
+/* ---------- Expertise explorer ---------- */
+.exp-wrap{display:grid;grid-template-columns:392px 1fr;gap:26px;align-items:start}
+.exp-list{display:flex;flex-direction:column;gap:10px}
+.exp-btn{display:flex;align-items:center;gap:14px;text-align:start;width:100%;background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 17px;transition:.25s;box-shadow:0 3px 10px rgba(4,18,31,.03)}
+.exp-btn:hover{border-color:var(--gold);transform:translateX(-3px)}
+html[dir="ltr"] .exp-btn:hover{transform:translateX(3px)}
+.exp-btn .e-ico{width:44px;height:44px;border-radius:13px;background:rgba(194,160,89,.13);color:#96762F;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:.25s}
+.exp-btn .e-ico svg{width:21px;height:21px}
+.exp-btn .e-t{flex:1;font-weight:700;font-size:14.5px;color:var(--navy);line-height:1.5}
+.exp-btn .e-num{font-size:11px;font-weight:800;color:#B7A476;letter-spacing:1px}
+.exp-btn .e-arrow{color:#C3B28A;transition:.25s;flex-shrink:0}
+.exp-btn .e-arrow svg{width:17px;height:17px;display:block}
+.exp-btn.active{background:linear-gradient(135deg,var(--navy-800),var(--navy));border-color:var(--navy)}
+.exp-btn.active .e-t{color:#fff}
+.exp-btn.active .e-ico{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#fff}
+.exp-btn.active .e-arrow{color:var(--gold-2)}
+.exp-btn.active .e-num{color:var(--gold-2)}
+.exp-detail{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:var(--shadow);position:sticky;top:104px}
+.exp-detail-img{height:272px;position:relative;overflow:hidden}
+.exp-detail-img img{width:100%;height:100%;object-fit:cover}
+.exp-detail-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,18,31,.62),transparent 55%)}
+.exp-detail-img .ghost{position:absolute;bottom:2px;inset-inline-end:18px;font-size:76px;font-weight:800;color:rgba(255,255,255,.16);line-height:1;z-index:2}
+.exp-detail-img .tag-on-img{position:absolute;bottom:18px;inset-inline-start:24px;z-index:2;color:#fff}
+.exp-detail-img .tag-on-img small{color:var(--gold-2);font-weight:700;font-size:12px;display:block}
+.exp-detail-img .tag-on-img h3{font-size:24px;line-height:1.4}
+.exp-detail-body{padding:28px 30px 32px}
+.exp-detail-body p{color:var(--muted);font-size:16px;line-height:1.95;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px}
+.chips span{background:rgba(194,160,89,.1);border:1px solid rgba(194,160,89,.35);color:#7C5F24;font-size:12.5px;font-weight:700;padding:7px 14px;border-radius:999px}
+.fade-swap{animation:fadeSwap .45s ease}
+@keyframes fadeSwap{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- Track record ---------- */
+.track{background:radial-gradient(800px 420px at 90% 0%,rgba(194,160,89,.18),transparent 60%),linear-gradient(150deg,var(--navy-950),var(--navy-800) 60%,var(--navy));color:#fff;position:relative;overflow:hidden}
+.track .sec-title{color:#fff}
+.track .sec-sub{color:#A9BFCE}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:20px}
+.counter-card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:28px 20px;text-align:center;transition:.3s}
+.counter-card:hover{border-color:rgba(194,160,89,.55);transform:translateY(-5px);background:rgba(255,255,255,.07)}
+.counter-card .c-num{font-size:clamp(34px,3.6vw,50px);font-weight:800;line-height:1.1;background:linear-gradient(120deg,var(--gold-3),var(--gold-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.counter-card .c-lbl{font-size:13px;color:#A9BFCE;margin-top:8px;line-height:1.6}
+.since-banner{display:flex;align-items:center;gap:16px;background:rgba(194,160,89,.1);border:1px dashed rgba(194,160,89,.5);border-radius:16px;padding:14px 22px;margin-bottom:34px;color:var(--gold-3);font-weight:700;font-size:15px}
+.since-banner svg{width:20px;height:20px;flex-shrink:0;color:var(--gold-2)}
+.ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ach-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:26px 24px;transition:.3s}
+.ach-card:hover{background:rgba(255,255,255,.08);transform:translateY(-5px)}
+.ach-card .a-ico{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.ach-card .a-ico svg{width:22px;height:22px}
+.ach-card h3{font-size:18px;margin-bottom:10px;color:#fff;line-height:1.5}
+.ach-card p{font-size:14px;color:#B4C8D6;line-height:1.85}
+
+/* ---------- Why ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 24px;transition:.32s;position:relative;overflow:hidden}
+.why-card::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:0;transition:.3s}
+.why-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:rgba(194,160,89,.45)}
+.why-card:hover::before{opacity:1}
+.why-card .w-ico{width:56px;height:56px;border-radius:17px;background:linear-gradient(135deg,var(--navy),var(--navy-600));color:var(--gold-2);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.why-card .w-ico svg{width:26px;height:26px}
+.why-card h3{font-size:18.5px;color:var(--navy);margin-bottom:10px;line-height:1.55}
+.why-card p{font-size:14px;color:var(--muted);line-height:1.85}
+.why-num{position:absolute;top:14px;inset-inline-end:18px;font-size:13px;font-weight:800;color:#D8C99A}
+
+/* ---------- Process ---------- */
+.steps-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative;margin-bottom:30px}
+.steps-row::before{content:"";position:absolute;top:31px;inset-inline:12%;height:2px;background:repeating-linear-gradient(90deg,#D8C99A 0 8px,transparent 8px 16px);z-index:0}
+.step-btn{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:12px;padding:6px 8px;border-radius:18px;transition:.25s}
+.step-btn .s-circ{width:62px;height:62px;border-radius:50%;background:#fff;border:2px solid var(--line);color:#B3A276;font-size:20px;font-weight:800;display:flex;align-items:center;justify-content:center;transition:.3s;box-shadow:var(--shadow-sm)}
+.step-btn .s-t{font-weight:700;font-size:15px;color:var(--muted);text-align:center;line-height:1.5;transition:.25s}
+.step-btn:hover .s-circ{border-color:var(--gold)}
+.step-btn.active .s-circ{background:linear-gradient(135deg,var(--gold-2),var(--gold));border-color:var(--gold);color:#fff;transform:scale(1.1);box-shadow:0 14px 28px rgba(194,160,89,.45)}
+.step-btn.active .s-t{color:var(--navy)}
+.step-panel{background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow-sm);padding:38px 42px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
+.step-panel .sp-num{font-size:74px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:2px #DCC88F}
+.step-panel h3{font-size:25px;color:var(--navy);margin-bottom:8px}
+.step-panel p{color:var(--muted);font-size:15.5px;max-width:560px}
+.step-panel .sp-chip{background:rgba(194,160,89,.12);border:1px solid rgba(194,160,89,.4);color:#7C5F24;font-weight:700;font-size:13px;padding:11px 18px;border-radius:999px;white-space:nowrap}
+.step-dots{display:flex;justify-content:center;gap:8px;margin-top:20px}
+.step-dots button{width:9px;height:9px;border-radius:50%;background:#D9CFAF;transition:.3s;padding:0}
+.step-dots button.active{background:var(--gold);width:28px;border-radius:99px}
+
+/* ---------- CTA ---------- */
+.cta-card{position:relative;border-radius:30px;overflow:hidden;background:radial-gradient(700px 380px at 90% -20%,rgba(217,188,126,.35),transparent 60%),linear-gradient(135deg,var(--navy-800),var(--navy) 55%,#0D4A6E);color:#fff;padding:64px 56px;text-align:center;box-shadow:var(--shadow)}
+.cta-card::before{content:"";position:absolute;inset:14px;border:1px solid rgba(217,188,126,.28);border-radius:20px;pointer-events:none}
+.cta-card .eyebrow{justify-content:center}
+.cta-card h2{font-size:clamp(30px,4vw,46px);line-height:1.35;margin-bottom:16px}
+.cta-card p{color:#C3D2DF;max-width:680px;margin:0 auto 34px;font-size:16.5px;position:relative;z-index:1}
+.cta-btns{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;margin-bottom:18px}
+.cta-note{font-size:12.5px;color:#8FA5B8;position:relative;z-index:1}
+
+/* ---------- Footer ---------- */
+footer{background:var(--navy-950);color:#A9BFCE;padding:72px 0 0;border-top:1px solid rgba(194,160,89,.25)}
+.foot-grid{display:grid;grid-template-columns:1.35fr .8fr 1fr 1fr;gap:40px;padding-bottom:48px}
+.foot-logo{width:280px;height:82px;border-radius:12px;overflow:hidden;background:#000;border:1px solid rgba(194,160,89,.35);margin-bottom:18px}
+.foot-logo img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+footer h4{color:#fff;font-size:16px;margin-bottom:18px}
+footer p{font-size:13.5px;line-height:1.9}
+.foot-links{display:flex;flex-direction:column;gap:11px}
+.foot-links a,.foot-links button{font-size:14px;color:#A9BFCE;text-align:start;transition:.2s;padding:0;width:fit-content}
+.foot-links a:hover,.foot-links button:hover{color:var(--gold-2);transform:translateX(-3px)}
+html[dir="ltr"] .foot-links a:hover,html[dir="ltr"] .foot-links button:hover{transform:translateX(3px)}
+.foot-contact li{list-style:none;display:flex;gap:10px;font-size:13.5px;margin-bottom:13px;align-items:flex-start}
+.foot-contact svg{width:16px;height:16px;color:var(--gold);flex-shrink:0;margin-top:4px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#72899C}
+.foot-bottom b{color:#CDBB8F}
+
+/* ---------- Modal ---------- */
+.modal-overlay{position:fixed;inset:0;background:rgba(3,14,25,.68);backdrop-filter:blur(6px);z-index:500;display:flex;align-items:center;justify-content:center;padding:18px;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal-overlay.open{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:26px;width:100%;max-width:640px;max-height:92vh;overflow-y:auto;box-shadow:0 40px 90px rgba(0,0,0,.45);transform:translateY(24px) scale(.98);transition:transform .35s;position:relative}
+.modal-overlay.open .modal{transform:none}
+.modal-head{background:linear-gradient(135deg,var(--navy-800),var(--navy));color:#fff;padding:30px 34px 26px;position:relative;border-radius:26px 26px 0 0}
+.modal-head .m-eyerow{color:var(--gold-2);font-size:12px;font-weight:700;margin-bottom:6px}
+html[lang="en"] .modal-head .m-eyerow{text-transform:uppercase;letter-spacing:2px}
+.modal-head h3{font-size:26px;line-height:1.4}
+.modal-head p{color:#B4C8D6;font-size:13.5px;margin-top:6px}
+.modal-close{position:absolute;top:18px;inset-inline-end:18px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;display:flex;align-items:center;justify-content:center;transition:.25s}
+.modal-close:hover{background:var(--gold);color:var(--navy-900);transform:rotate(90deg)}
+.modal-close svg{width:17px;height:17px}
+.modal-body{padding:28px 34px 34px}
+.m-type-pills{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.m-pill{border:1.5px solid var(--line);border-radius:14px;padding:13px 12px;font-weight:700;font-size:13.5px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:8px;transition:.25s;background:#fff;text-align:center;line-height:1.5}
+.m-pill svg{width:18px;height:18px;flex-shrink:0}
+.m-pill.active{border-color:var(--gold);background:rgba(194,160,89,.1);color:var(--navy)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.f-group{margin-bottom:15px}
+.f-group label{display:block;font-size:13px;font-weight:700;color:var(--navy);margin-bottom:7px}
+.f-group input,.f-group select,.f-group textarea{width:100%;border:1.5px solid #DFD8C6;border-radius:12px;padding:12px 15px;font-size:14px;background:#FBFAF6;transition:.25s;color:var(--ink)}
+.f-group input:focus,.f-group select:focus,.f-group textarea:focus{outline:none;border-color:var(--gold);background:#fff;box-shadow:0 0 0 4px rgba(194,160,89,.14)}
+.f-group .invalid{border-color:#C0392B!important;box-shadow:0 0 0 4px rgba(192,57,43,.1)!important}
+.f-group textarea{resize:vertical;min-height:96px}
+.form-error{display:none;background:#FDECEA;border:1px solid #F3C2BB;color:#9C2B1E;font-size:13px;font-weight:600;border-radius:12px;padding:11px 16px;margin-bottom:15px}
+.form-error.show{display:block}
+.modal-foot{display:flex;gap:12px;margin-top:6px}
+.modal-foot .btn{flex:1}
+.success-box{text-align:center;padding:14px 0 4px;display:none}
+.success-box.show{display:block}
+.suc-ico{width:82px;height:82px;border-radius:50%;background:linear-gradient(135deg,var(--gold-2),var(--gold));margin:0 auto 20px;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 18px 36px rgba(194,160,89,.4);animation:pop .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+.suc-ico svg{width:38px;height:38px}
+.success-box h3{font-size:23px;color:var(--navy);margin-bottom:10px}
+.success-box p{color:var(--muted);font-size:14.5px;margin-bottom:20px}
+.ref-chip{display:inline-flex;gap:10px;align-items:center;background:var(--bg);border:1px dashed var(--gold);border-radius:999px;padding:9px 20px;font-size:13.5px;margin-bottom:24px}
+.ref-chip b{color:var(--navy);letter-spacing:.5px}
+
+/* back to top */
+#toTop{position:fixed;bottom:24px;inset-inline-end:24px;width:50px;height:50px;border-radius:50%;background:var(--navy);color:var(--gold-2);border:1px solid rgba(194,160,89,.5);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;z-index:300;opacity:0;pointer-events:none;transition:.3s;transform:translateY(12px)}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop:hover{background:var(--gold);color:#fff}
+#toTop svg{width:20px;height:20px}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1080px){
+  nav.main-nav{display:none}
+  .hamburger{display:flex}
+  .exp-wrap{grid-template-columns:330px 1fr}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .counters{grid-template-columns:repeat(2,1fr)}
+  .ach-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:880px){
+  .hero-grid{grid-template-columns:1fr;gap:46px}
+  .about-grid{grid-template-columns:1fr;gap:44px}
+  .svc-grid{grid-template-columns:1fr}
+  .exp-wrap{grid-template-columns:1fr}
+  .exp-list{flex-direction:row;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x}
+  .exp-btn{min-width:230px;scroll-snap-align:start}
+  .exp-detail{position:static}
+  .step-panel{grid-template-columns:1fr;text-align:center;justify-items:center;padding:32px 24px}
+  .step-panel .sp-num{font-size:52px}
+  .section{padding:70px 0}
+  .cta-card{padding:48px 26px}
+  .float-badge{inset-inline-start:8px;bottom:96px}
+}
+@media(max-width:620px){
+  .steps-row{grid-template-columns:repeat(4,1fr);gap:6px}
+  .steps-row::before{inset-inline:8%}
+  .step-btn .s-t{font-size:11.5px}
+  .step-btn .s-circ{width:48px;height:48px;font-size:16px}
+  .steps-row::before{top:24px}
+  .why-grid{grid-template-columns:1fr}
+  .hero-mini{grid-template-columns:repeat(3,1fr);gap:8px}
+  .hero-mini .lbl{font-size:10.5px}
+  .nav-cta-btn{display:none}
+  .logo-wrap{width:150px;height:46px}
+  .f-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .modal-head,.modal-body{padding-inline:22px}
+  .m-type-pills{grid-template-columns:1fr}
+  .about-media .main-img{height:320px}
+  .hero-imgs figure{height:110px}
+}
+</style>
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="container">
+    <span data-i18n="top_note">الكويت • دول الخليج • الأسواق الدولية</span>
+    <div class="topbar-left">
+      <a href="mailto:info@daralkhalaf.com" dir="ltr">info@daralkhalaf.com</a>
+      <a href="tel:+96522270000" dir="ltr">+965 2227 0000</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header id="siteHeader">
+  <div class="container nav-wrap">
+    <a href="#home" class="logo-wrap" aria-label="Dar AlKhalaf">
+      <img src="https://i.postimg.cc/8sQG74Km/Logo-Horizontal-Format-Original-Version-PNG.png" alt="دار الخلف للاستشارات والتدريب — Dar AlKhalaf">
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about" data-link="about" data-i18n="nav_about">من نحن</a>
+      <a href="#services" data-link="services" data-i18n="nav_services">خدماتنا الرئيسية</a>
+      <a href="#expertise" data-link="expertise" data-i18n="nav_expertise">مجالات خبرتنا</a>
+      <a href="#track" data-link="track" data-i18n="nav_track">سجلّنا بالأرقام</a>
+      <a href="#why" data-link="why" data-i18n="nav_why">لماذا دار الخلف؟</a>
+      <a href="#process" data-link="process" data-i18n="nav_process">كيف نعمل؟</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        <span id="langToggleTxt">EN</span>
+      </button>
+      <button class="btn btn-gold btn-nav nav-cta-btn" data-open-modal="consulting" data-i18n="nav_cta">اطلب عرضاً</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" data-i18n="nav_about">من نحن</a>
+    <a href="#services" data-i18n="nav_services">خدماتنا الرئيسية</a>
+    <a href="#expertise" data-i18n="nav_expertise">مجالات خبرتنا</a>
+    <a href="#track" data-i18n="nav_track">سجلّنا بالأرقام</a>
+    <a href="#why" data-i18n="nav_why">لماذا دار الخلف؟</a>
+    <a href="#process" data-i18n="nav_process">كيف نعمل؟</a>
+    <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    <button class="btn btn-gold" data-open-modal="consulting" data-i18n="nav_cta">اطلب عرضاً</button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-pattern">
+    <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#D9BC7E" stroke-width="1">
+      <g id="pat"></g>
+      <script><![CDATA[document.getElementById('pat').innerHTML=Array.from({length:60},(_,i)=>{const x=(i%10)*85+20,y=Math.floor(i/10)*100+20;return `<path d="M${x} ${y-26} L${x+26} ${y} L${x} ${y+26} L${x-26} ${y} Z"/><rect x="${x-11}" y="${y-11}" width="22" height="22" transform="rotate(45 ${x} ${y})"/>`}).join('')]]></script>
+    </svg>
+  </div>
+  <div class="container hero-grid">
+    <div class="reveal in">
+      <span class="hero-badge"><span class="dot"></span><span data-i18n="hero_badge">دار الخلف للاستشارات والتدريب — منذ 2009</span></span>
+      <h1 data-i18n="hero_title">خبرات متكاملة.<br><span class="tg">حلول تصنع الفرق.</span></h1>
+      <p class="hero-sub" data-i18n="hero_sub">استشارات متخصصة وتدريب مهني لتطوير المؤسسات وبناء القدرات</p>
+      <p class="hero-p" data-i18n="hero_p">نقدّم خدمات استشارية ودراسات فنية واقتصادية وبرامج ومناهج تدريبية وتطويراً مهنياً للجهات الحكومية ومؤسسات القطاع الخاص في الكويت ودول الخليج والأسواق الدولية.</p>
+      <div class="hero-cta">
+        <a href="#services" class="btn btn-gold"><span data-i18n="hero_cta1">استكشف خدماتنا</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></a>
+        <button class="btn btn-outline" data-open-modal="consulting"><span data-i18n="hero_cta2">اطلب عرضاً</span></button>
+      </div>
+      <p class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span data-i18n="hero_note">للجهات الحكومية ومؤسسات القطاع الخاص</span>
+      </p>
+      <div class="hero-mini">
+        <div><div class="num">7,347</div><div class="lbl" data-i18n="ms1l">مشاركة تدريبية مسجلة</div></div>
+        <div><div class="num">17</div><div class="lbl" data-i18n="ms2l">مشروع غذائي تمت دراسته</div></div>
+        <div><div class="num">ISO 9001</div><div class="lbl" data-i18n="ms3l">منشأة صناعية مؤهلة</div></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal in">
+      <div class="since-badge"><b data-i18n="since_badge_t">منذ 2009</b><span data-i18n="since_badge_s">أكثر من 15 عاماً من الخبرة</span></div>
+      <div class="logo-card">
+        <div class="logo-card-img">
+          <img src="https://www.designarena.ai/u/99a9d392-5be0-4176-94ce-8e934a9bb53f" alt="شعار دار الخلف للاستشارات والتدريب">
+        </div>
+        <div class="logo-card-cap">
+          <span data-i18n="logo_cap">الشعار الرسمي لدار الخلف</span>
+          <b>EST. 2009 — KUWAIT</b>
+        </div>
+      </div>
+      <div class="float-badge">
+        <span class="fb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.5"/><path d="M22 10v6"/></svg></span>
+        <span><span class="fb-num" data-i18n="float_t">7,347</span><span class="fb-lbl" style="display:block" data-i18n="float_s">مشاركة تدريبية موثقة</span></span>
+      </div>
+      <div class="hero-imgs">
+        <figure><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=900&auto=format&fit=crop" alt="فريق عمل استشاري" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=900&auto=format&fit=crop" alt="برنامج تدريبي" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 1. About -->
+<section class="section section-white" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img class="main-img" src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop" alt="اجتماع فريق عمل" loading="lazy">
+      <div class="about-exp"><b>2009</b><span data-i18n="track_since">منذ 2009</span></div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow" data-i18n="about_eyebrow">01 · من نحن</span>
+      <h2 class="sec-title" data-i18n="about_title">نجمع بين المعرفة<br><span class="tg">والخبرة العملية.</span></h2>
+      <p class="lead" data-i18n="about_lead">دار الخلف للاستشارات والتدريب شركة كويتية متعددة التخصصات تأسست عام 2009.</p>
+      <p data-i18n="about_p1">نقدّم خدمات استشارية ودراسات فنية واقتصادية وبرامج ومناهج تدريبية وتطوير مهني للجهات الحكومية ومؤسسات القطاع الخاص في الكويت ودول الخليج والأسواق الدولية.</p>
+      <p data-i18n="about_p2">نجمع بين المعرفة المتخصصة والخبرة العملية والتعاون المهني لتقديم حلول تساعد المؤسسات على اتخاذ قرارات مدروسة، وتطوير عملياتها، وتعزيز قدرات كوادرها البشرية.</p>
+      <ul class="about-checks">
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span data-i18n="about_c1">استشارات متعددة التخصصات</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span data-i18n="about_c2">دراسات فنية واقتصادية موثوقة</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span data-i18n="about_c3">برامج تدريب قيادي ومهني وفني</span></li>
+      </ul>
+      <div class="about-btns">
+        <a href="#services" class="btn btn-navy" data-i18n="about_btn1">استكشف خدماتنا</a>
+        <button class="btn btn-outline-navy" data-open-modal="consulting" data-i18n="about_btn2">اطلب عرضاً</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Core Services -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="srv_eyebrow">02 · خدماتنا الرئيسية</span>
+      <h2 class="sec-title" data-i18n="srv_title">خدمتان محوريتان،<br><span class="tg">أثرٌ واحد: التطوير.</span></h2>
+      <p class="sec-sub" data-i18n="srv_sub">من التقييم والدراسة إلى التنفيذ والتدريب — نرافق مؤسستكم في كل خطوة.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc-card reveal">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop" alt="استشارات ودراسات متخصصة" loading="lazy">
+          <span class="svc-tag" data-i18n="srv1_tag">الاستشارات والدراسات</span>
+        </div>
+        <div class="svc-body">
+          <h3 data-i18n="srv1_title">الاستشارات والدراسات المتخصصة</h3>
+          <p data-i18n="srv1_p">نساعد المؤسسات على تقييم الفرص والمشاريع، وتطوير أنظمتها الإدارية والتشغيلية، وإعداد الدراسات الفنية والاقتصادية، وتطوير رأس المال البشري، من خلال خدمات استشارية متعددة التخصصات.</p>
+          <div class="svc-list">
+            <span data-i18n="srv1_b1">تقييم الفرص والمشاريع</span>
+            <span data-i18n="srv1_b2">تطوير الأنظمة الإدارية والتشغيلية</span>
+            <span data-i18n="srv1_b3">دراسات فنية واقتصادية</span>
+            <span data-i18n="srv1_b4">تطوير رأس المال البشري</span>
+          </div>
+          <button class="btn btn-gold" data-open-modal="consulting"><span data-i18n="srv_btn1">اطلب عرضاً استشارياً</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></button>
+        </div>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-img">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1200&auto=format&fit=crop" alt="تدريب وتطوير مهني" loading="lazy">
+          <span class="svc-tag" data-i18n="srv2_tag">التدريب والتطوير المهني</span>
+        </div>
+        <div class="svc-body">
+          <h3 data-i18n="srv2_title">التدريب والتطوير المهني</h3>
+          <p data-i18n="srv2_p">من خلال معهد دار الخلف للتدريب الأهلي، نطوّر وننسّق وننفّذ برامج تدريبية تستهدف تنمية الكفاءات الإدارية والقيادية والفنية، وتعزيز السلامة والجاهزية التشغيلية، وتلبية الاحتياجات المهنية المتخصصة.</p>
+          <div class="svc-list">
+            <span data-i18n="srv2_b1">كفاءات إدارية وقيادية</span>
+            <span data-i18n="srv2_b2">كفاءات فنية ومتخصصة</span>
+            <span data-i18n="srv2_b3">سلامة وجاهزية تشغيلية</span>
+            <span data-i18n="srv2_b4">احتياجات مهنية مخصصة</span>
+          </div>
+          <button class="btn btn-gold" data-open-modal="training"><span data-i18n="srv_btn2">اطلب عرضاً تدريبياً</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Expertise -->
+<section class="section section-white" id="expertise">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="exp_eyebrow">03 · مجالات خبرتنا</span>
+      <h2 class="sec-title" data-i18n="exp_title">سبعة مجالات،<br><span class="tg">عمقٌ تخصصي واحد.</span></h2>
+      <p class="sec-sub" data-i18n="exp_sub">اختر مجال الخبرة لاستكشاف نطاق خدماتنا وما نقدّمه فيه تحديداً.</p>
+    </div>
+    <div class="exp-wrap">
+      <div class="exp-list reveal" id="expList" role="tablist"></div>
+      <div class="exp-detail reveal" id="expDetail"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Track Record -->
+<section class="section track" id="track">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="track_eyebrow">04 · خبراتنا بالأرقام</span>
+      <h2 class="sec-title" data-i18n="track_title">سجلٌّ موثّق من الإنجاز<br><span class="tg">منذ عام 2009.</span></h2>
+      <p class="sec-sub" data-i18n="track_sub">مسيرة حافلة وإنجازات متميزة في تقديم الاستشارات والتدريب المتخصص لشركات ومؤسسات رائدة في دولة الكويت ومنطقة الخليج.</p>
+    </div>
+    <div class="counters reveal">
+      <div class="counter-card"><div class="c-num"><span class="countup" data-target="7347">0</span></div><div class="c-lbl" data-i18n="tc1l">المشاركات التدريبية المسجلة</div></div>
+      <div class="counter-card"><div class="c-num"><span class="countup" data-target="17">0</span></div><div class="c-lbl" data-i18n="tc2l">مشروعاً غذائياً مقترحاً</div></div>
+      <div class="counter-card"><div class="c-num"><span class="countup" data-target="9">0</span></div><div class="c-lbl" data-i18n="tc3l">منشآت صناعية مؤهلة</div></div>
+      <div class="counter-card"><div class="c-num"><span class="countup" data-target="2">0</span></div><div class="c-lbl" data-i18n="tc4l">عقدان مع الهيئة العامة للصناعة</div></div>
+    </div>
+    <div class="since-banner reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+      <span data-i18n="track_since">منذ 2009</span><span style="opacity:.65;font-weight:400">—</span><span data-i18n="track_sub_short">أكثر من 15 عاماً من الاستشارات والتدريب المتخصص في الكويت والخليج</span>
+    </div>
+    <div class="ach-grid">
+      <article class="ach-card reveal">
+        <span class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.5"/><path d="M22 10v6"/></svg></span>
+        <h3 data-i18n="b1t">تدريب متخصص موثّق</h3>
+        <p data-i18n="b1p">نفّذت دار الخلف برامج تدريبية متخصصة في المجالات الإدارية والمهنية والفنية، بإجمالي 7,347 مشاركة تدريبية مسجلة.</p>
+      </article>
+      <article class="ach-card reveal">
+        <span class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></span>
+        <h3 data-i18n="b2t">دراسات جدوى للمشاريع الغذائية</h3>
+        <p data-i18n="b2p">أعدّت دار الخلف دراسات جدوى شملت 17 مشروعاً غذائياً مقترحاً، تضمنت دراسات مبدئية وأعمالاً تفصيلية لاحقة لبعض المشاريع.</p>
+      </article>
+      <article class="ach-card reveal">
+        <span class="a-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <h3 data-i18n="b3t">تأهيل صناعي لنظام ISO 9001</h3>
+        <p data-i18n="b3p">نفّذت دار الخلف عقدين لصالح الهيئة العامة للصناعة، لتأهيل تسع منشآت صناعية لتطبيق متطلبات نظام إدارة الجودة ISO 9001.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Why -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow" data-i18n="why_eyebrow">05 · لماذا دار الخلف؟</span>
+      <h2 class="sec-title" data-i18n="why_title">لماذا تختارنا المؤسسات؟</h2>
+      <p class="sec-sub" data-i18n="why_sub">أربع ركائز تجعل حلولنا عملية، وموثوقة، ومصممة حول احتياجكم الفعلي.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card reveal"><span class="why-num">01</span>
+        <span class="w-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span>
+        <h3 data-i18n="why1t">خبرات متعددة التخصصات</h3><p data-i18n="why1p">نجمع خبرات إدارية واقتصادية وفنية وتدريبية لمعالجة متطلبات متنوعة.</p></article>
+      <article class="why-card reveal"><span class="why-num">02</span>
+        <span class="w-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+        <h3 data-i18n="why2t">حلول مصممة وفق الاحتياج</h3><p data-i18n="why2p">نحدد منهجية العمل والخبرات المناسبة بناءً على أهداف كل عميل.</p></article>
+      <article class="why-card reveal"><span class="why-num">03</span>
+        <span class="w-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m9 17 3.5-4.5L15 15l4-6"/><path d="M19 3v4h-4"/></svg></span>
+        <h3 data-i18n="why3t">سجل من الأعمال الفعلية</h3><p data-i18n="why3p">تستند خدماتنا إلى دراسات ومشاريع وبرامج تدريبية منفذة وخبرات مهنية متخصصة.</p></article>
+      <article class="why-card reveal"><span class="why-num">04</span>
+        <span class="w-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+        <h3 data-i18n="why4t">تعاون مهني دولي</h3><p data-i18n="why4p">نستفيد من علاقات العمل والتعاون مع مؤسسات وخبراء متخصصين في قطاعات مختلفة.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. How We Work -->
+<section class="section section-white" id="process">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow" data-i18n="proc_eyebrow">06 · كيف نعمل؟</span>
+      <h2 class="sec-title" data-i18n="proc_title">أربع خطوات واضحة من<br><span class="tg">الفهم إلى التسليم.</span></h2>
+      <p class="sec-sub" data-i18n="proc_sub">منهجية منظمة تضمن وضوح النطاق، وجودة المخرجات، واتفاقاً كاملاً على النتائج المتوقعة.</p>
+    </div>
+    <div class="reveal">
+      <div class="steps-row" id="stepsRow"></div>
+      <div class="step-panel" id="stepPanel"></div>
+      <div class="step-dots" id="stepDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. CTA -->
+<section class="section" id="contact" style="padding-top:20px">
+  <div class="container">
+    <div class="cta-card reveal">
+      <span class="eyebrow" data-i18n="cta_eyebrow">07 · دعوة للتواصل</span>
+      <h2 data-i18n="cta_title">لنبحث احتياجات مؤسستكم</h2>
+      <p data-i18n="cta_p">سواء كنتم بحاجة إلى دراسة متخصصة، أو خدمات استشارية، أو برنامج لتطوير كفاءات موظفيكم، يسعدنا مناقشة متطلباتكم وتقديم المقترح المناسب.</p>
+      <div class="cta-btns">
+        <button class="btn btn-gold" data-open-modal="consulting"><span data-i18n="cta_b1">اطلب عرضاً استشارياً</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></button>
+        <button class="btn btn-outline" data-open-modal="training"><span data-i18n="cta_b2">اطلب عرضاً تدريبياً</span></button>
+      </div>
+      <p class="cta-note" data-i18n="cta_note">نرد عادة خلال يومي عمل • سرية تامة لبياناتكم</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="https://i.postimg.cc/8sQG74Km/Logo-Horizontal-Format-Original-Version-PNG.png" alt="دار الخلف للاستشارات والتدريب"></div>
+        <p data-i18n="foot_p">شركة كويتية متعددة التخصصات منذ 2009 — استشارات متخصصة وتدريب مهني للجهات الحكومية والقطاع الخاص في الكويت والخليج والأسواق الدولية.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot_links">روابط سريعة</h4>
+        <div class="foot-links">
+          <a href="#about" data-i18n="nav_about">من نحن</a>
+          <a href="#services" data-i18n="nav_services">خدماتنا الرئيسية</a>
+          <a href="#track" data-i18n="nav_track">سجلّنا بالأرقام</a>
+          <a href="#why" data-i18n="nav_why">لماذا دار الخلف؟</a>
+          <a href="#process" data-i18n="nav_process">كيف نعمل؟</a>
+          <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="foot_exp">مجالات الخبرة</h4>
+        <div class="foot-links" id="footExpLinks"></div>
+      </div>
+      <div>
+        <h4 data-i18n="foot_contact">تواصل معنا</h4>
+        <ul class="foot-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="foot_addr">دولة الكويت — منطقة الخليج والأسواق الدولية</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@daralkhalaf.com" dir="ltr">info@daralkhalaf.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+96522270000" dir="ltr">+965 2227 0000</a></li>
+        </ul>
+        <button class="btn btn-gold btn-nav" style="margin-top:6px" data-open-modal="consulting" data-i18n="nav_cta">اطلب عرضاً</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="foot_rights">© 2026 دار الخلف للاستشارات والتدريب. جميع الحقوق محفوظة.</span>
+      <b><span data-i18n="foot_tag">دار الخلف للاستشارات والتدريب</span> • EST. 2009</b>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-head">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="m-eyerow" id="mEyebrow">طلب عرض استشاري</div>
+      <h3 id="mTitle">اطلب عرضاً استشارياً</h3>
+      <p data-i18n="m_sub">املأ النموذج وسنعود إليكم بمقترح أولي مصمم وفق احتياجكم.</p>
+    </div>
+    <div class="modal-body">
+      <form id="reqForm" novalidate>
+        <div class="m-type-pills">
+          <button type="button" class="m-pill" id="pillConsult" onclick="setModalType('consulting')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg>
+            <span data-i18n="type_cons">استشارة / دراسة متخصصة</span></button>
+          <button type="button" class="m-pill" id="pillTrain" onclick="setModalType('training')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.5"/><path d="M22 10v6"/></svg>
+            <span data-i18n="type_train">برنامج تدريبي / تطوير مهني</span></button>
+        </div>
+        <div class="form-error" id="formError"></div>
+        <div class="f-row">
+          <div class="f-group"><label data-i18n="f_name" for="fName">الاسم الكامل *</label>
+            <input id="fName" type="text" data-i18n-ph="ph_name" placeholder="أدخل الاسم الكامل"></div>
+          <div class="f-group"><label data-i18n="f_org" for="fOrg">جهة العمل / المؤسسة</label>
+            <input id="fOrg" type="text" data-i18n-ph="ph_org" placeholder="اسم المؤسسة (اختياري)"></div>
+        </div>
+        <div class="f-row">
+          <div class="f-group"><label data-i18n="f_email" for="fEmail">البريد الإلكتروني *</label>
+            <input id="fEmail" type="email" dir="ltr" data-i18n-ph="ph_email" placeholder="name@company.com"></div>
+          <div class="f-group"><label data-i18n="f_phone" for="fPhone">رقم الهاتف</label>
+            <input id="fPhone" type="tel" dir="ltr" data-i18n-ph="ph_phone" placeholder="+965 ..."></div>
+        </div>
+        <div class="f-row">
+          <div class="f-group"><label data-i18n="f_type" for="fType">نوع الطلب</label>
+            <select id="fType">
+              <option value="consulting" data-i18n="type_cons">استشارة / دراسة متخصصة</option>
+              <option value="training" data-i18n="type_train">برنامج تدريبي / تطوير مهني</option>
+            </select></div>
+          <div class="f-group"><label data-i18n="f_field" for="fField">مجال الاهتمام</label>
+            <select id="fField"></select></div>
+        </div>
+        <div class="f-group"><label data-i18n="f_msg" for="fMsg">تفاصيل احتياجكم *</label>
+          <textarea id="fMsg" data-i18n-ph="ph_msg" placeholder="اشرح باختصار طبيعة الدراسة أو البرنامج المطلوب..."></textarea></div>
+        <div class="modal-foot">
+          <button type="submit" class="btn btn-gold" data-i18n="m_submit">إرسال طلب العرض</button>
+          <button type="button" class="btn btn-outline-navy" onclick="closeModal()" data-i18n="m_cancel">إلغاء</button>
+        </div>
+      </form>
+      <div class="success-box" id="successBox">
+        <span class="suc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <h3 data-i18n="m_success_t">تم استلام طلبكم بنجاح</h3>
+        <p data-i18n="m_success_p">شكراً لثقتكم بدار الخلف. سيقوم فريقنا بمراجعة طلبكم والتواصل معكم خلال يومي عمل.</p>
+        <div class="ref-chip"><span data-i18n="m_ref">رقم المرجع</span><b id="refNumber" dir="ltr">DAK-2026-0000</b></div>
+        <p id="successSummary" style="font-size:13.5px"></p>
+        <button class="btn btn-navy" onclick="closeModal()" data-i18n="m_done">حسناً</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+</button>
+
+<script>
+/* ===================== i18n dictionary ===================== */
+const I18N = {
+ar:{
+ top_note:"الكويت • دول الخليج • الأسواق الدولية",
+ nav_about:"من نحن",nav_services:"خدماتنا الرئيسية",nav_expertise:"مجالات خبرتنا",nav_track:"سجلّنا بالأرقام",nav_why:"لماذا دار الخلف؟",nav_process:"كيف نعمل؟",nav_contact:"تواصل معنا",nav_cta:"اطلب عرضاً",
+ hero_badge:"دار الخلف للاستشارات والتدريب — منذ 2009",
+ hero_title:"خبرات متكاملة.<br><span class='tg'>حلول تصنع الفرق.</span>",
+ hero_sub:"استشارات متخصصة وتدريب مهني لتطوير المؤسسات وبناء القدرات",
+ hero_p:"نقدّم خدمات استشارية ودراسات فنية واقتصادية وبرامج ومناهج تدريبية وتطويراً مهنياً للجهات الحكومية ومؤسسات القطاع الخاص في الكويت ودول الخليج والأسواق الدولية.",
+ hero_cta1:"استكشف خدماتنا",hero_cta2:"اطلب عرضاً",hero_note:"للجهات الحكومية ومؤسسات القطاع الخاص",
+ ms1l:"مشاركة تدريبية مسجلة",ms2l:"مشروع غذائي تمت دراسته",ms3l:"منشأة صناعية مؤهلة",
+ logo_cap:"الشعار الرسمي لدار الخلف",since_badge_t:"منذ 2009",since_badge_s:"أكثر من 15 عاماً من الخبرة",
+ float_t:"7,347",float_s:"مشاركة تدريبية موثقة",
+ about_eyebrow:"01 · من نحن",about_title:"نجمع بين المعرفة<br><span class='tg'>والخبرة العملية.</span>",
+ about_lead:"دار الخلف للاستشارات والتدريب شركة كويتية متعددة التخصصات تأسست عام 2009.",
+ about_p1:"نقدّم خدمات استشارية ودراسات فنية واقتصادية وبرامج ومناهج تدريبية وتطوير مهني للجهات الحكومية ومؤسسات القطاع الخاص في الكويت ودول الخليج والأسواق الدولية.",
+ about_p2:"نجمع بين المعرفة المتخصصة والخبرة العملية والتعاون المهني لتقديم حلول تساعد المؤسسات على اتخاذ قرارات مدروسة، وتطوير عملياتها، وتعزيز قدرات كوادرها البشرية.",
+ about_c1:"استشارات متعددة التخصصات",about_c2:"دراسات فنية واقتصادية موثوقة",about_c3:"برامج تدريب قيادي ومهني وفني",
+ about_btn1:"استكشف خدماتنا",about_btn2:"اطلب عرضاً",
+ srv_eyebrow:"02 · خدماتنا الرئيسية",srv_title:"خدمتان محوريتان،<br><span class='tg'>أثرٌ واحد: التطوير.</span>",
+ srv_sub:"من التقييم والدراسة إلى التنفيذ والتدريب — نرافق مؤسستكم في كل خطوة.",
+ srv1_tag:"الاستشارات والدراسات",srv1_title:"الاستشارات والدراسات المتخصصة",
+ srv1_p:"نساعد المؤسسات على تقييم الفرص والمشاريع، وتطوير أنظمتها الإدارية والتشغيلية، وإعداد الدراسات الفنية والاقتصادية، وتطوير رأس المال البشري، من خلال خدمات استشارية متعددة التخصصات.",
+ srv1_b1:"تقييم الفرص والمشاريع",srv1_b2:"تطوير الأنظمة الإدارية والتشغيلية",srv1_b3:"دراسات فنية واقتصادية",srv1_b4:"تطوير رأس المال البشري",
+ srv2_tag:"التدريب والتطوير المهني",srv2_title:"التدريب والتطوير المهني",
+ srv2_p:"من خلال معهد دار الخلف للتدريب الأهلي، نطوّر وننسّق وننفّذ برامج تدريبية تستهدف تنمية الكفاءات الإدارية والقيادية والفنية، وتعزيز السلامة والجاهزية التشغيلية، وتلبية الاحتياجات المهنية المتخصصة.",
+ srv2_b1:"كفاءات إدارية وقيادية",srv2_b2:"كفاءات فنية ومتخصصة",srv2_b3:"سلامة وجاهزية تشغيلية",srv2_b4:"احتياجات مهنية مخصصة",
+ srv_btn1:"اطلب عرضاً استشارياً",srv_btn2:"اطلب عرضاً تدريبياً",
+ exp_eyebrow:"03 · مجالات خبرتنا",exp_title:"سبعة مجالات،<br><span class='tg'>عمقٌ تخصصي واحد.</span>",
+ exp_sub:"اختر مجال الخبرة لاستكشاف نطاق خدماتنا وما نقدّمه فيه تحديداً.",exp_num:"مجال الخبرة",exp_req:"اطلب عرضاً في هذا المجال",
+ track_eyebrow:"04 · خبراتنا بالأرقام",track_title:"سجلٌّ موثّق من الإنجاز<br><span class='tg'>منذ عام 2009.</span>",
+ track_sub:"مسيرة حافلة وإنجازات متميزة في تقديم الاستشارات والتدريب المتخصص لشركات ومؤسسات رائدة في دولة الكويت ومنطقة الخليج.",
+ track_sub_short:"أكثر من 15 عاماً من الاستشارات والتدريب المتخصص في الكويت والخليج",
+ tc1l:"المشاركات التدريبية المسجلة",tc2l:"مشروعاً غذائياً مقترحاً",tc3l:"منشآت صناعية مؤهلة",tc4l:"عقدان مع الهيئة العامة للصناعة",
+ b1t:"تدريب متخصص موثّق",b1p:"نفّذت دار الخلف برامج تدريبية متخصصة في المجالات الإدارية والمهنية والفنية، بإجمالي 7,347 مشاركة تدريبية مسجلة.",
+ b2t:"دراسات جدوى للمشاريع الغذائية",b2p:"أعدّت دار الخلف دراسات جدوى شملت 17 مشروعاً غذائياً مقترحاً، تضمنت دراسات مبدئية وأعمالاً تفصيلية لاحقة لبعض المشاريع.",
+ b3t:"تأهيل صناعي لنظام ISO 9001",b3p:"نفّذت دار الخلف عقدين لصالح الهيئة العامة للصناعة، لتأهيل تسع منشآت صناعية لتطبيق متطلبات نظام إدارة الجودة ISO 9001.",
+ track_since:"منذ 2009",
+ why_eyebrow:"05 · لماذا دار الخلف؟",why_title:"لماذا تختارنا المؤسسات؟",
+ why_sub:"أربع ركائز تجعل حلولنا عملية، وموثوقة، ومصممة حول احتياجكم الفعلي.",
+ why1t:"خبرات متعددة التخصصات",why1p:"نجمع خبرات إدارية واقتصادية وفنية وتدريبية لمعالجة متطلبات متنوعة.",
+ why2t:"حلول مصممة وفق الاحتياج",why2p:"نحدد منهجية العمل والخبرات المناسبة بناءً على أهداف كل عميل.",
+ why3t:"سجل من الأعمال الفعلية",why3p:"تستند خدماتنا إلى دراسات ومشاريع وبرامج تدريبية منفذة وخبرات مهنية متخصصة.",
+ why4t:"تعاون مهني دولي",why4p:"نستفيد من علاقات العمل والتعاون مع مؤسسات وخبراء متخصصين في قطاعات مختلفة.",
+ proc_eyebrow:"06 · كيف نعمل؟",proc_title:"أربع خطوات واضحة من<br><span class='tg'>الفهم إلى التسليم.</span>",
+ proc_sub:"منهجية منظمة تضمن وضوح النطاق، وجودة المخرجات، واتفاقاً كاملاً على النتائج المتوقعة.",
+ cta_eyebrow:"07 · دعوة للتواصل",cta_title:"لنبحث احتياجات مؤسستكم",
+ cta_p:"سواء كنتم بحاجة إلى دراسة متخصصة، أو خدمات استشارية، أو برنامج لتطوير كفاءات موظفيكم، يسعدنا مناقشة متطلباتكم وتقديم المقترح المناسب.",
+ cta_b1:"اطلب عرضاً استشارياً",cta_b2:"اطلب عرضاً تدريبياً",cta_note:"نرد عادة خلال يومي عمل • سرية تامة لبياناتكم",
+ foot_p:"شركة كويتية متعددة التخصصات منذ 2009 — استشارات متخصصة وتدريب مهني للجهات الحكومية والقطاع الخاص في الكويت والخليج والأسواق الدولية.",
+ foot_links:"روابط سريعة",foot_exp:"مجالات الخبرة",foot_contact:"تواصل معنا",
+ foot_addr:"دولة الكويت — منطقة الخليج والأسواق الدولية",
+ foot_rights:"© 2026 دار الخلف للاستشارات والتدريب. جميع الحقوق محفوظة.",foot_tag:"دار الخلف للاستشارات والتدريب",
+ m_eyebrow_cons:"طلب عرض استشاري",m_eyebrow_train:"طلب عرض تدريبي",m_title_cons:"اطلب عرضاً استشارياً",m_title_train:"اطلب عرضاً تدريبياً",
+ m_sub:"املأ النموذج وسنعود إليكم بمقترح أولي مصمم وفق احتياجكم.",
+ f_name:"الاسم الكامل *",f_org:"جهة العمل / المؤسسة",f_email:"البريد الإلكتروني *",f_phone:"رقم الهاتف",f_type:"نوع الطلب",f_field:"مجال الاهتمام",f_msg:"تفاصيل احتياجكم *",
+ ph_name:"أدخل الاسم الكامل",ph_org:"اسم المؤسسة (اختياري)",ph_email:"name@company.com",ph_phone:"+965 ...",ph_msg:"اشرح باختصار طبيعة الدراسة أو البرنامج المطلوب...",
+ type_cons:"استشارة / دراسة متخصصة",type_train:"برنامج تدريبي / تطوير مهني",
+ m_submit:"إرسال طلب العرض",m_cancel:"إلغاء",
+ m_success_t:"تم استلام طلبكم بنجاح",m_success_p:"شكراً لثقتكم بدار الخلف. سيقوم فريقنا بمراجعة طلبكم والتواصل معكم خلال يومي عمل.",
+ m_ref:"رقم المرجع",m_done:"حسناً",
+ err_required:"يرجى تعبئة الحقول المطلوبة وتحديداً الاسم والبريد الإلكتروني",err_email:"يرجى إدخال بريد إلكتروني صحيح",err_msg:"يرجى كتابة تفاصيل احتياجكم باختصار",
+ field_placeholder:"اختر مجال الاهتمام",field_general:"مجال عام / متعدد التخصصات"
+},
+en:{
+ top_note:"Kuwait • Gulf Region • International Markets",
+ nav_about:"Who We Are",nav_services:"Core Services",nav_expertise:"Areas of Expertise",nav_track:"Our Track Record",nav_why:"Why Dar AlKhalaf?",nav_process:"How We Work",nav_contact:"Contact",nav_cta:"Request a Proposal",
+ hero_badge:"Dar AlKhalaf for Consulting & Training — Since 2009",
+ hero_title:"Integrated Expertise.<br><span class='tg'>Solutions that Make a Difference.</span>",
+ hero_sub:"Specialized consulting and professional training to strengthen organizations and develop capabilities.",
+ hero_p:"We provide consulting services, technical and economic studies, and professional training solutions to government entities and private-sector organizations in Kuwait, across the Gulf, and in international markets.",
+ hero_cta1:"Explore Our Services",hero_cta2:"Request a Proposal",hero_note:"For government entities & the private sector",
+ ms1l:"Recorded training participations",ms2l:"Food projects studied",ms3l:"Industrial facilities supported",
+ logo_cap:"Official logo — Dar AlKhalaf",since_badge_t:"Since 2009",since_badge_s:"15+ years of expertise",
+ float_t:"7,347",float_s:"documented training participations",
+ about_eyebrow:"01 · Who We Are",about_title:"Specialized Knowledge.<br><span class='tg'>Practical Experience.</span>",
+ about_lead:"Established in Kuwait in 2009, Dar AlKhalaf for Consulting & Training is a multidisciplinary company.",
+ about_p1:"We provide consulting services, technical and economic studies, and professional training solutions to government entities and private-sector organizations in Kuwait, across the Gulf, and in international markets.",
+ about_p2:"We bring together specialized knowledge, practical experience, and professional collaboration to help organizations make informed decisions, improve operations, and develop workforce capabilities.",
+ about_c1:"Multidisciplinary consulting",about_c2:"Trusted technical & economic studies",about_c3:"Leadership, professional & technical training",
+ about_btn1:"Explore Our Services",about_btn2:"Request a Proposal",
+ srv_eyebrow:"02 · Our Core Services",srv_title:"Two Core Services,<br><span class='tg'>One Outcome: Progress.</span>",
+ srv_sub:"From assessment and study to delivery and training — we support your organization at every step.",
+ srv1_tag:"Consulting & Studies",srv1_title:"Consulting & Specialized Studies",
+ srv1_p:"We help organizations assess projects and opportunities, improve management and operational systems, prepare technical and economic studies, and strengthen human capital through multidisciplinary advisory services.",
+ srv1_b1:"Project & opportunity assessment",srv1_b2:"Management & operational systems",srv1_b3:"Technical & economic studies",srv1_b4:"Human capital development",
+ srv2_tag:"Training & Development",srv2_title:"Training & Professional Development",
+ srv2_p:"Through Dar AlKhalaf Private Training Institute, we develop, coordinate, and deliver training programs that strengthen management, leadership, and technical competencies, improve safety and operational readiness, and address specialized professional requirements.",
+ srv2_b1:"Management & leadership competencies",srv2_b2:"Technical & specialized skills",srv2_b3:"Safety & operational readiness",srv2_b4:"Tailored professional needs",
+ srv_btn1:"Request a Consulting Proposal",srv_btn2:"Request a Training Proposal",
+ exp_eyebrow:"03 · Areas of Expertise",exp_title:"Seven Disciplines,<br><span class='tg'>One Depth of Expertise.</span>",
+ exp_sub:"Select an area to explore the scope of our services within that discipline.",exp_num:"Area of Expertise",exp_req:"Request a proposal in this area",
+ track_eyebrow:"04 · Our Track Record",track_title:"A Documented Record<br><span class='tg'>of Achievement Since 2009.</span>",
+ track_sub:"Since 2009, Dar AlKhalaf has delivered specialized consulting and professional training services to companies and institutions in Kuwait and across the Gulf region.",
+ track_sub_short:"Over 15 years of specialized consulting and training in Kuwait and the Gulf",
+ tc1l:"Recorded training participations",tc2l:"Proposed food projects",tc3l:"Industrial facilities qualified",tc4l:"Contracts for the Public Authority for Industry",
+ b1t:"Documented Specialized Training",b1p:"Dar AlKhalaf has delivered specialized training programs across management, professional, and technical disciplines, with a total of 7,347 recorded training participations.",
+ b2t:"Feasibility Studies for Food Projects",b2p:"Dar AlKhalaf prepared feasibility studies covering 17 proposed food-related projects, including preliminary assessments and more detailed studies for selected projects.",
+ b3t:"ISO 9001 Industrial Readiness",b3p:"Dar AlKhalaf completed two contracts for Kuwait's Public Authority for Industry, providing ISO 9001 implementation-readiness support to nine industrial facilities.",
+ track_since:"Since 2009",
+ why_eyebrow:"05 · Why Dar AlKhalaf?",why_title:"Why Organizations Choose Us",
+ why_sub:"Four pillars that keep our solutions practical, credible, and designed around your real needs.",
+ why1t:"Multidisciplinary Expertise",why1p:"We bring together management, economic, technical, and training expertise to address diverse requirements.",
+ why2t:"Tailored Solutions",why2p:"We align methodologies and expertise with the objectives of each client.",
+ why3t:"Demonstrated Experience",why3p:"Our capabilities are supported by completed studies, projects, training engagements, and specialized professional experience.",
+ why4t:"International Professional Collaboration",why4p:"We utilize our professional relationships with specialized institutions and experts across different sectors.",
+ proc_eyebrow:"06 · How We Work",proc_title:"Four Clear Steps,<br><span class='tg'>From Understanding to Delivery.</span>",
+ proc_sub:"A structured methodology ensuring a clear scope, quality deliverables, and full alignment on expected outcomes.",
+ cta_eyebrow:"07 · Get in Touch",cta_title:"Let's Discuss Your Organization's Needs",
+ cta_p:"Whether you require a specialized study, consulting services, or a workforce development program, we would be pleased to discuss your requirements and prepare a proposal tailored to your needs.",
+ cta_b1:"Request a Consulting Proposal",cta_b2:"Request a Training Proposal",cta_note:"Typically replies within two business days • Your data remains confidential",
+ foot_p:"A Kuwaiti multidisciplinary company since 2009 — specialized consulting and professional training for government and private-sector organizations in Kuwait, the Gulf, and international markets.",
+ foot_links:"Quick Links",foot_exp:"Areas of Expertise",foot_contact:"Contact Us",
+ foot_addr:"State of Kuwait — Serving the Gulf & International Markets",
+ foot_rights:"© 2026 Dar AlKhalaf for Consulting & Training. All rights reserved.",foot_tag:"Dar AlKhalaf for Consulting & Training",
+ m_eyebrow_cons:"Consulting Proposal Request",m_eyebrow_train:"Training Proposal Request",m_title_cons:"Request a Consulting Proposal",m_title_train:"Request a Training Proposal",
+ m_sub:"Complete the form and we will return with a preliminary proposal tailored to your needs.",
+ f_name:"Full name *",f_org:"Organization",f_email:"Email address *",f_phone:"Phone number",f_type:"Request type",f_field:"Area of interest",f_msg:"Describe your needs *",
+ ph_name:"Enter your full name",ph_org:"Organization name (optional)",ph_email:"name@company.com",ph_phone:"+965 ...",ph_msg:"Briefly describe the study or program required...",
+ type_cons:"Consulting / Specialized study",type_train:"Training program / Professional development",
+ m_submit:"Submit Request",m_cancel:"Cancel",
+ m_success_t:"Request received successfully",m_success_p:"Thank you for trusting Dar AlKhalaf. Our team will review your request and contact you within two business days.",
+ m_ref:"Reference no.",m_done:"Done",
+ err_required:"Please complete the required fields, including name and email",err_email:"Please enter a valid email address",err_msg:"Please briefly describe your needs",
+ field_placeholder:"Select an area of interest",field_general:"General / Multidisciplinary"
+}};
+
+const ICONS = {
+ users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+ chart:'<path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/>',
+ leaf:'<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+ shield:'<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+ award:'<circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>',
+ globe:'<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+ cap:'<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.5"/><path d="M22 10v6"/>'
+};
+function icon(n){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+ICONS[n]+'</svg>';}
+
+const EXP = [
+ {icon:'users',img:'https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop',
+  ar:{t:'الاستشارات الإدارية ورأس المال البشري',d:'تطوير الهياكل التنظيمية وأنظمة الموارد البشرية، والتخطيط الاستراتيجي، وتقييم الكفاءات والقيادات، وإدارة المواهب والأداء، والتخطيط للتعاقب الوظيفي.',tags:['الهياكل التنظيمية','أنظمة الموارد البشرية','التخطيط الاستراتيجي','تقييم الكفاءات والقيادات','إدارة المواهب والأداء','التعاقب الوظيفي']},
+  en:{t:'Management & Human Capital Consulting',d:'Organizational structures, HR systems, strategic planning, competency and leadership assessment, talent and performance management, and succession planning.',tags:['Organizational Structures','HR Systems','Strategic Planning','Competency Assessment','Talent Management','Succession Planning']}},
+ {icon:'chart',img:'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop',
+  ar:{t:'الدراسات الاقتصادية ودراسات الجدوى',d:'تقييم الفرص الاستثمارية والمشاريع الإنتاجية، وإعداد الدراسات الفنية والاقتصادية وتحليل السوق والتكاليف والمتطلبات التشغيلية.',tags:['الفرص الاستثمارية','دراسات الجدوى','تحليل السوق','تقييم التكاليف','المتطلبات التشغيلية']},
+  en:{t:'Economic & Feasibility Studies',d:'Assessment of investment opportunities and productive projects, technical and economic feasibility studies, market analysis, cost evaluation, and operational requirements.',tags:['Investment Opportunities','Feasibility Studies','Market Analysis','Cost Evaluation','Operational Requirements']}},
+ {icon:'leaf',img:'https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1200&auto=format&fit=crop',
+  ar:{t:'الزراعة والثروة الحيوانية والسمكية والنظم الغذائية',d:'دراسات الإنتاج النباتي والحيواني، والصحة الحيوانية والأمن الحيوي، والاستزراع السمكي، والأعلاف والصناعات الغذائية، والاقتصاد الزراعي.',tags:['الإنتاج النباتي والحيواني','الصحة الحيوانية والأمن الحيوي','الاستزراع السمكي','الأعلاف والصناعات الغذائية','الاقتصاد الزراعي']},
+  en:{t:'Agriculture, Livestock, Fisheries & Food Systems',d:'Crop and livestock production studies, animal health and biosecurity, aquaculture, feed and food industries, and agricultural economics.',tags:['Crop & Livestock Production','Animal Health & Biosecurity','Aquaculture','Feed & Food Industries','Agricultural Economics']}},
+ {icon:'shield',img:'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=1200&auto=format&fit=crop',
+  ar:{t:'الاستشارات الصناعية والأمن والسلامة',d:'الدراسات الصناعية والفنية، وتقييم المخاطر، وتطوير منظومات الأمن والسلامة والاستعداد للطوارئ.',tags:['الدراسات الصناعية والفنية','تقييم المخاطر','منظومات الأمن والسلامة','الاستعداد للطوارئ']},
+  en:{t:'Industrial, Safety & Security Consulting',d:'Industrial and technical studies, risk assessments, safety and security systems, and emergency preparedness.',tags:['Industrial Studies','Risk Assessment','Safety & Security Systems','Emergency Preparedness']}},
+ {icon:'award',img:'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop',
+  ar:{t:'الجودة والتميز التشغيلي',d:'تطوير السياسات وإجراءات التشغيل القياسية وأنظمة الإدارة والجودة، والتأهيل لتطبيق المعايير الدولية وتحسين الأداء.',tags:['السياسات وإجراءات التشغيل القياسية','أنظمة الإدارة والجودة','المعايير الدولية ISO','تحسين الأداء']},
+  en:{t:'Quality & Operational Excellence',d:'Policies, standard operating procedures, management and quality systems, readiness to implement international standards, and performance improvement.',tags:['Policies & SOPs','Quality Management Systems','International Standards','Performance Improvement']}},
+ {icon:'globe',img:'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=1200&auto=format&fit=crop',
+  ar:{t:'الاستشارات البيئية والبيولوجية والبحرية',d:'الدراسات والاستشارات البيئية والبيولوجية، والدراسات الفنية والتشغيلية البحرية، وتقييم المشاريع والمخاطر ومتطلبات السلامة ذات العلاقة.',tags:['الدراسات البيئية والبيولوجية','الدراسات البحرية الفنية','تقييم المشاريع والمخاطر','متطلبات السلامة']},
+  en:{t:'Environmental, Biological & Maritime Consulting',d:'Environmental and biological studies and consulting, maritime technical and operational studies, project and risk assessments, and related safety requirements.',tags:['Environmental Studies','Maritime Studies','Project & Risk Assessment','Safety Requirements']}},
+ {icon:'cap',img:'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop',
+  ar:{t:'التدريب القيادي والمهني والفني',d:'برامج تطوير القيادات، والمهارات المهنية، والأمن والسلامة، والإطفاء والإنقاذ، وقيادة الحوادث، والتدريب البحري والزراعي والفني المتخصص.',tags:['تطوير القيادات','المهارات المهنية','الأمن والسلامة','الإطفاء والإنقاذ','قيادة الحوادث','التدريب البحري والزراعي','التدريب الفني المتخصص']},
+  en:{t:'Leadership, Professional & Technical Training',d:'Leadership development, professional skills, safety and security, firefighting and rescue, incident command, maritime, agricultural, and specialized technical training.',tags:['Leadership Development','Professional Skills','Safety & Security','Firefighting & Rescue','Incident Command','Maritime Training','Specialized Technical Training']}}
+];
+
+const STEPS = [
+ {ar:{t:'فهم الاحتياجات',d:'نحدد أهداف العميل وطبيعة التحديات والمخرجات المطلوبة.',chip:'ورقة تحديد الأهداف والتحديات'},en:{t:'Understanding Needs',d:"We identify the client's objectives, challenges, and expected deliverables.",chip:'Agreed objectives & challenge brief'}},
+ {ar:{t:'تحديد نطاق العمل',d:'نحدد نطاق العمل والمنهجية ومن ثم نحدد الخبرات الفنية والمهنية المناسبة للتنفيذ.',chip:'نطاق عمل ومنهجية متفق عليهما'},en:{t:'Defining the Scope of Work',d:'We define the scope, methodology, and required expertise.',chip:'Agreed scope & methodology'}},
+ {ar:{t:'التنفيذ',d:'ننفذ المهام المتفق عليها بالتنسيق مع الجهات والخبراء المعنيين.',chip:'تنفيذ منسق مع الجهات والخبراء'},en:{t:'Delivery',d:'We deliver agreed assignments in coordination with relevant specialists and institutions.',chip:'Coordinated delivery with specialists'}},
+ {ar:{t:'مراجعة المخرجات',d:'نراجع ونقدم النتائج والمخرجات وفق نطاق العمل والمعايير المتفق عليها.',chip:'مخرجات مراجعة وموثقة'},en:{t:'Review',d:'We review and provide deliverables aligned with the agreed scope and requirements.',chip:'Reviewed, documented deliverables'}}
+];
+
+let lang = 'ar';
+let currentExp = 0;
+let currentStep = 0;
+let modalType = 'consulting';
+
+/* ===================== Renderers ===================== */
+function renderExp(){
+  const list = document.getElementById('expList');
+  const arrow = lang==='ar'
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>';
+  list.innerHTML = EXP.map((e,i)=>`
+    <button class="exp-btn ${i===currentExp?'active':''}" onclick="selectExp(${i})" role="tab" aria-selected="${i===currentExp}">
+      <span class="e-ico">${icon(e.icon)}</span>
+      <span class="e-t">${e[lang].t}</span>
+      <span class="e-num">${String(i+1).padStart(2,'0')}</span>
+      <span class="e-arrow">${arrow}</span>
+    </button>`).join('');
+  renderExpDetail(false);
+  document.getElementById('footExpLinks').innerHTML =
+    EXP.map((e,i)=>`<button onclick="gotoExp(${i})">${e[lang].t}</button>`).join('');
+}
+function renderExpDetail(animate=true){
+  const e = EXP[currentExp];
+  const box = document.getElementById('expDetail');
+  box.innerHTML = `
+    <div class="${animate?'fade-swap':''}">
+      <div class="exp-detail-img">
+        <img src="${e.img}" alt="${e[lang].t}" loading="lazy">
+        <span class="ghost">${String(currentExp+1).padStart(2,'0')}</span>
+        <div class="tag-on-img"><small>${I18N[lang].exp_num} ${String(currentExp+1).padStart(2,'0')} / 07</small><h3>${e[lang].t}</h3></div>
+      </div>
+      <div class="exp-detail-body">
+        <p>${e[lang].d}</p>
+        <div class="chips">${e[lang].tags.map(t=>`<span>${t}</span>`).join('')}</div>
+        <button class="btn btn-navy" onclick="openModal(${currentExp===6?"'training'":"'consulting'"},${currentExp})">
+          ${I18N[lang].exp_req}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        </button>
+      </div>
+    </div>`;
+}
+function selectExp(i){ currentExp=i; renderExp(); }
+function gotoExp(i){ currentExp=i; renderExp(); document.getElementById('expertise').scrollIntoView({behavior:'smooth'}); }
+
+function renderSteps(){
+  document.getElementById('stepsRow').innerHTML = STEPS.map((s,i)=>`
+    <button class="step-btn ${i===currentStep?'active':''}" onclick="selectStep(${i})">
+      <span class="s-circ">${i+1}</span><span class="s-t">${s[lang].t}</span>
+    </button>`).join('');
+  document.getElementById('stepDots').innerHTML = STEPS.map((s,i)=>
+    `<button class="${i===currentStep?'active':''}" onclick="selectStep(${i})" aria-label="Step ${i+1}"></button>`).join('');
+  const s = STEPS[currentStep][lang];
+  document.getElementById('stepPanel').innerHTML = `
+    <div class="sp-num">${String(currentStep+1).padStart(2,'0')}</div>
+    <div><h3>${s.t}</h3><p>${s.d}</p></div>
+    <span class="sp-chip">✓&nbsp; ${s.chip}</span>`;
+  document.getElementById('stepPanel').classList.remove('fade-swap');
+  void document.getElementById('stepPanel').offsetWidth;
+  document.getElementById('stepPanel').classList.add('fade-swap');
+}
+function selectStep(i){ currentStep=i; renderSteps(); }
+
+/* ===================== Language ===================== */
+function setLang(l){
+  lang = l;
+  const html = document.documentElement;
+  html.lang = l;
+  html.dir = l==='ar' ? 'rtl' : 'ltr';
+  document.title = l==='ar'
+    ? 'دار الخلف للاستشارات والتدريب | Dar AlKhalaf for Consulting & Training'
+    : 'Dar AlKhalaf for Consulting & Training | دار الخلف للاستشارات والتدريب';
+  document.getElementById('langToggleTxt').textContent = l==='ar' ? 'EN' : 'عربي';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    if(I18N[l][k] !== undefined) el.innerHTML = I18N[l][k];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-ph');
+    if(I18N[l][k] !== undefined) el.placeholder = I18N[l][k];
+  });
+  renderExp(); renderSteps(); populateFieldSelect(); updateModalTexts();
+}
+function toggleLang(){ setLang(lang==='ar' ? 'en' : 'ar'); }
+
+/* ===================== Modal ===================== */
+function populateFieldSelect(){
+  const sel = document.getElementById('fField');
+  const prev = sel.selectedIndex;
+  sel.innerHTML = `<option value="">${I18N[lang].field_placeholder}</option>` +
+    EXP.map((e,i)=>`<option value="${i}">${e[lang].t}</option>`).join('') +
+    `<option value="general">${I18N[lang].field_general}</option>`;
+  sel.selectedIndex = Math.min(prev, sel.options.length-1);
+}
+function updateModalTexts(){
+  document.getElementById('mEyebrow').textContent = I18N[lang][modalType==='consulting'?'m_eyebrow_cons':'m_eyebrow_train'];
+  document.getElementById('mTitle').textContent  = I18N[lang][modalType==='consulting'?'m_title_cons':'m_title_train'];
+  document.getElementById('pillConsult').classList.toggle('active', modalType==='consulting');
+  document.getElementById('pillTrain').classList.toggle('active', modalType==='training');
+}
+function setModalType(type){
+  modalType = type;
+  document.getElementById('fType').value = type;
+  updateModalTexts();
+}
+function openModal(type='consulting', fieldIdx=null){
+  modalType = type;
+  document.getElementById('fType').value = type;
+  updateModalTexts();
+  document.getElementById('reqForm').style.display = 'block';
+  document.getElementById('successBox').classList.remove('show');
+  document.getElementById('formError').classList.remove('show');
+  document.querySelectorAll('#reqForm .invalid').forEach(el=>el.classList.remove('invalid'));
+  if(fieldIdx !== null && fieldIdx !== undefined){
+    document.getElementById('fField').selectedIndex = fieldIdx + 1;
+  }
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(()=>document.getElementById('fName').focus(), 250);
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+function closeModal(){
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('modalOverlay').addEventListener('click', e=>{ if(e.target.id==='modalOverlay') closeModal(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
+document.getElementById('fType').addEventListener('change', e=>setModalType(e.target.value));
+
+document.querySelectorAll('[data-open-modal]').forEach(btn=>{
+  btn.addEventListener('click', ()=>openModal(btn.getAttribute('data-open-modal')));
+});
+
+document.getElementById('reqForm').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  const name = document.getElementById('fName');
+  const email = document.getElementById('fEmail');
+  const msg = document.getElementById('fMsg');
+  const err = document.getElementById('formError');
+  [name,email,msg].forEach(el=>el.classList.remove('invalid'));
+  let msgText = '';
+  if(!name.value.trim() || !email.value.trim()){ msgText = I18N[lang].err_required; (!name.value.trim())&&name.classList.add('invalid'); (!email.value.trim())&&email.classList.add('invalid'); }
+  else if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())){ msgText = I18N[lang].err_email; email.classList.add('invalid'); }
+  else if(!msg.value.trim()){ msgText = I18N[lang].err_msg; msg.classList.add('invalid'); }
+  if(msgText){ err.textContent = msgText; err.classList.add('show'); return; }
+  err.classList.remove('show');
+  const ref = 'DAK-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random()*9000);
+  document.getElementById('refNumber').textContent = ref;
+  const fieldSel = document.getElementById('fField');
+  const fieldTxt = fieldSel.options[fieldSel.selectedIndex] ? fieldSel.options[fieldSel.selectedIndex].text : '';
+  const typeTxt = I18N[lang][modalType==='consulting'?'type_cons':'type_train'];
+  document.getElementById('successSummary').textContent =
+    (lang==='ar' ? 'نوع الطلب: ' : 'Request type: ') + typeTxt + (fieldTxt && fieldSel.value!=='' ? ' • ' + fieldTxt : '');
+  document.getElementById('reqForm').style.display = 'none';
+  document.getElementById('successBox').classList.add('show');
+});
+['fName','fEmail','fMsg'].forEach(id=>{
+  document.getElementById(id).addEventListener('input', e=>e.target.classList.remove('invalid'));
+});
+
+/* ===================== Header / Nav ===================== */
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', ()=>{
+  header.classList.toggle('scrolled', window.scrollY > 10);
+  document.getElementById('toTop').classList.toggle('show', window.scrollY > 650);
+}, {passive:true});
+
+const mobileMenu = document.getElementById('mobileMenu');
+document.getElementById('hamburger').addEventListener('click', ()=>mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>mobileMenu.classList.remove('open')));
+
+/* Scrollspy */
+const spyObs = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      document.querySelectorAll('nav.main-nav a').forEach(a=>{
+        a.classList.toggle('active', a.getAttribute('data-link') === en.target.id);
+      });
+    }
+  });
+},{rootMargin:'-38% 0px -55% 0px'});
+['about','services','expertise','track','why','process'].forEach(id=>{
+  const el = document.getElementById(id); if(el) spyObs.observe(el);
+});
+
+/* Reveal on scroll */
+const revealObs = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); revealObs.unobserve(en.target);} });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>revealObs.observe(el));
+
+/* Counters */
+function animateCount(el){
+  const target = parseInt(el.getAttribute('data-target'),10);
+  const dur = 1700; const start = performance.now();
+  function tick(now){
+    const p = Math.min((now-start)/dur, 1);
+    const eased = 1 - Math.pow(1-p, 3);
+    el.textContent = Math.round(target*eased).toLocaleString('en-US');
+    if(p<1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+const countObs = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ animateCount(en.target); countObs.unobserve(en.target);} });
+},{threshold:.4});
+document.querySelectorAll('.countup').forEach(el=>countObs.observe(el));
+
+/* Auto-advance process steps until user interacts */
+let stepTimer = setInterval(()=>{ currentStep = (currentStep+1)%STEPS.length; renderSteps(); }, 5000);
+document.getElementById('stepsRow').addEventListener('click', ()=>{ clearInterval(stepTimer); }, {once:true});
+
+/* Init */
+setLang('ar');
+</script>
+</body>
+</html>
